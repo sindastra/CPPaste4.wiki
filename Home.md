@@ -1,6 +1,6 @@
 ### Welcome to the CPPaste4 wiki!
 
-**CPPaste4** is a web-app used to store and share code pastes!
+**CPPaste4** is a minimalistic web-app used to store and share code pastes!
 
 The name is derived from **CPP** (**C++**) and **Paste**!
 
