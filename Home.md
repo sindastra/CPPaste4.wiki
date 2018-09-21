@@ -1,9 +1,9 @@
-Welcome to the CPPaste4 wiki!
+### Welcome to the CPPaste4 wiki!
 
-CPPaste4 is a web-app to use to store and share code pastes!
+**CPPaste4** is a web-app used to store and share code pastes!
 
-The name is derived from CPP (C++) and Paste!
+The name is derived from **CPP** (**C++**) and **Paste**!
 
-It's called version 4 as it's the fourth version I'm writing from scratch (each being completely different with a different goal) and this version is the first to be open source!
+It's called version **4** as it's the fourth version I'm writing from scratch (each being completely different and with a different goal) and this version is the first to be open source!
 
 A vanilla version (same as source) is hosted on https://www.cppaste.org/
